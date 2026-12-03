@@ -42,6 +42,10 @@ flowchart LR
 
 ### Live Demo
 
+![Admin Warehouse AI Agent Demo](assets/demo_admin_warehouse.gif)
+
+Full HD video (1280x720 MP4): [`assets/demo_admin_warehouse.mp4`](assets/demo_admin_warehouse.mp4)
+
 | Transaction Logging (NLP -> Google Sheets) | Automated Report & CSV Export |
 | :---: | :---: |
 | ![Telegram Transaction Logging Demo](assets/demo_telegram_append.jpg) | ![Telegram Report and CSV Export Demo](assets/demo_telegram_report.jpg) |
